@@ -22,7 +22,7 @@
 ## Quick Start
 
 ```powershell
-irm yusuferen97.me/toolbox | iex
+irm toolbox.yusuferen97.me/toolbox | iex
 ```
 
 > Requires **Administrator privileges** for full functionality.
